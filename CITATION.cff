@@ -1,19 +1,22 @@
 cff-version: 1.2.0
 message: "If you use these measurements or scripts, please cite them using the metadata in this file."
 type: dataset
-title: "aws-latency-my: latency from Malaysian networks to the AWS Malaysia and Singapore regions"
+title: "aws-latency-my: latency from networks in Malaysia to the AWS Malaysia and Singapore regions"
 abstract: >-
   One week of TCP connect measurements (22 to 30 November 2026) from Globalping probes in Malaysia to the EC2 and S3 API
   endpoints of the AWS Asia Pacific (Malaysia) and Asia Pacific (Singapore) regions, with a paired same-probe check, the
-  collector, the analysis and the charts. From 11 of 14 networks the Malaysia region answered 5 to 7 ms faster.
+  collector, the analysis and the charts. From 11 of the 14 networks compared, the Malaysia region answered about 6 ms
+  faster (5.6 to 7.5 ms).
 authors:
   - family-names: Malib
     given-names: Aiman
     orcid: "https://orcid.org/0009-0000-1719-9800"
     affiliation: "Sasa Teguh"
-version: 1.0.0
-date-released: "2026-11-30"
-license: CC-BY-4.0
+version: 1.0.1
+date-released: "2026-12-01"
+license:
+  - CC-BY-4.0
+  - MIT
 repository-code: "https://github.com/sasateguh/aws-latency-my"
 url: "https://builder.aws.com/content/3MpX2LO5TWaeqpRf67QlDGI8OQC/aws-malaysia-or-singapore-one-week-of-latency-from-malaysian-networks"
 keywords:

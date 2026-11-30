@@ -46,7 +46,7 @@ ax.tick_params(axis="x", colors=INK2)
 ax.tick_params(axis="y", length=0)
 ax.legend(loc="lower center", bbox_to_anchor=(0.42, 0.995), ncol=2, frameon=False, fontsize=8.5, labelcolor=INK,
           handletextpad=0.4, columnspacing=1.6)
-fig.suptitle("AWS Malaysia is 5 to 7 ms closer than Singapore from most Malaysian networks", x=0.02, ha="left", y=0.995,
+fig.suptitle("Most networks in Malaysia reach AWS Malaysia about 6 ms faster than Singapore", x=0.02, ha="left", y=0.995,
              fontsize=11.5, fontweight="bold", color=INK)
 fig.text(0.02, 0.952, "Globalping probes in Malaysia, 22 to 30 November 2026. One row per network and city; "
          "one mislocated probe left out.", fontsize=8, color=INK2)
