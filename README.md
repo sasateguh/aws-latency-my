@@ -57,6 +57,12 @@ The connect time minus the DNS time is one TCP round trip. Run each a few times 
 new rounds from Globalping, run `python3 collect.py` (one round, all four endpoints) or `python3 paired.py 4 15` (four paired
 rounds, 15 minutes apart). Both write to new files and never touch the published data.
 
+`collect_v2.py` is the second collector: one round measures the EC2 endpoints of Malaysia, Singapore, Jakarta
+(`ap-southeast-3`) and Bangkok (`ap-southeast-7`) and the S3 endpoints of Malaysia and Singapore, all from the same
+probes, and stores each probe's tags, coordinates, resolved address and the Globalping measurement id. With `--ipv6` it
+adds the dual-stack EC2 endpoints over IPv6, and with `--trace` one traceroute per probe. It runs five times a day through
+December 2026, and that month of data will be released as version 1.1.
+
 ## Method
 
 [Globalping](https://globalping.io) is a free network of probes run by volunteers and sponsors. On 30 November 2026 it listed
