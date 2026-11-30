@@ -734,5 +734,36 @@
    "with_loss": 7,
    "share": 0.0038
   }
+ },
+ "paired_ec2": {
+  "rounds": 5,
+  "pairs": 137,
+  "probes": 27,
+  "median_difference_sg_minus_my": 5.7,
+  "count": {
+   "singapore_faster": 22,
+   "malaysia_faster": 97,
+   "within_2ms": 18
+  },
+  "by_probe_type": {
+   "consumer": {
+    "pairs": 61,
+    "median_difference": 5.9,
+    "count": {
+     "malaysia_faster": 51,
+     "within_2ms": 7,
+     "singapore_faster": 3
+    }
+   },
+   "data_centre": {
+    "pairs": 76,
+    "median_difference": 5.6,
+    "count": {
+     "singapore_faster": 19,
+     "within_2ms": 11,
+     "malaysia_faster": 46
+    }
+   }
+  }
  }
 }

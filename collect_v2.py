@@ -73,6 +73,11 @@ def remaining():
         return 0
 
 
+def system_tags(probe):
+    """Globalping system tags only (such as eyeball-network): user tags start with "u-" and can carry personal handles."""
+    return [t for t in probe.get("tags") or [] if not t.startswith("u-")]
+
+
 def rows_from(measurement, kind, target, service, region, ip_version, ts, round_id):
     """One output row per probe result of a finished Globalping measurement."""
     out = []
@@ -81,7 +86,7 @@ def rows_from(measurement, kind, target, service, region, ip_version, ts, round_
         row = {"ts": ts, "round": round_id, "kind": kind, "target": target, "service": service, "region": region,
                "ip_version": ip_version, "measurement": measurement.get("id"), "asn": p.get("asn"),
                "network": p.get("network"), "city": p.get("city"), "latitude": p.get("latitude"),
-               "longitude": p.get("longitude"), "tags": p.get("tags") or [], "status": res.get("status"),
+               "longitude": p.get("longitude"), "tags": system_tags(p), "status": res.get("status"),
                "address": res.get("resolvedAddress")}
         if kind == "ping":
             s = res.get("stats") or {}

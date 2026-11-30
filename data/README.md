@@ -43,6 +43,10 @@ Malaysia one (`locations` set to the first measurement's id).
   from Kuching. Its 128 results stay in `latensi.jsonl` and are left out of every comparison (`EXCLUDE` in `analyse.py`).
 - The network name Globalping reports for AS219206 is a private person's name; in these files it is replaced by the registry
   handle `AS219206 (SVR4U-AS)`.
-- `latensi.jsonl` does not store probe ids, tags, coordinates or resolved addresses; probes are told apart only by network
-  and city. `paired.jsonl` stores them.
+- Globalping user-defined probe tags (those starting with `u-`) can carry personal handles, so they are not stored; only
+  system tags such as `eyeball-network` and `datacenter-network` remain.
+- In `paired.jsonl` one DiGi probe had intermittent round trips of about 275 to 320 ms to the Malaysia region; medians are
+  not affected, and the rows are kept as measured.
+- `latensi.jsonl` does not store probe tags, coordinates or resolved addresses; probes are told apart only by network and
+  city. `paired.jsonl` stores tags, coordinates, resolved addresses and the Globalping measurement ids.
 - One result failed (no reply); there were no measurement errors.

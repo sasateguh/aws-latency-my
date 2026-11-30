@@ -11,7 +11,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import collect_v2 as c  # noqa: E402
 
-PROBE = {"asn": 4788, "network": "TM", "city": "Kuala Lumpur", "latitude": 3.1, "longitude": 101.7, "tags": ["eyeball-network"]}
+PROBE = {"asn": 4788, "network": "TM", "city": "Kuala Lumpur", "latitude": 3.1, "longitude": 101.7,
+         "tags": ["eyeball-network", "u-someone:home"]}   # user tags must not be stored
 
 
 class FakeAPI:

@@ -48,7 +48,8 @@ for n in range(rounds):
     for side, d in (("Malaysia", a), ("Singapore", b)):
         for x in d["results"]:
             p, s = x["probe"], x["result"].get("stats", {})
-            key = (p.get("asn"), p.get("city"), p.get("network"), p.get("latitude"), p.get("longitude"), tuple(p.get("tags") or []))
+            key = (p.get("asn"), p.get("city"), p.get("network"), p.get("latitude"), p.get("longitude"),
+                   tuple(t for t in p.get("tags") or [] if not t.startswith("u-")))   # drop user tags: may be personal handles
             by_probe.setdefault(key, {})[side] = {"avg": s.get("avg"), "min": s.get("min"), "loss": s.get("loss"),
                                                   "address": x["result"].get("resolvedAddress")}
     with out.open("a") as f:

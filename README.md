@@ -18,6 +18,10 @@ so that anyone can check the result or run it again from their own network.
 
 ![Median TCP connect time per network and city, Malaysia against Singapore](chart-latency.png)
 
+- **Paired check:** on 30 November, five rounds measured Singapore from exactly the same 27 probes as Malaysia (137 pairs).
+  The Malaysia region was more than 2 ms faster in 97 pairs, within 2 ms in 18 and slower in 22, with a median difference of
+  5.7 ms (5.9 ms on consumer probes, 5.6 ms on data-centre probes). Per network the paired medians matched the week: TM
+  6.0 ms, Maxis 7.2 ms, TIME -0.2 ms, Terabix -4.5 ms and AS219206 -4.7 ms.
 - **From 11 of the 14 networks compared, the Malaysia region answered more than 2 ms faster** (EC2 endpoint): one network was
   within 2 ms and two were faster to Singapore. The S3 endpoint gave 10, 2 and 2.
 - **Across the 23 network and city groups**, the median of the group medians was 5.6 ms to Malaysia against 11.3 ms to
