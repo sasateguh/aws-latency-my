@@ -15,6 +15,7 @@ version: 1.0.0
 date-released: "2026-11-30"
 license: CC-BY-4.0
 repository-code: "https://github.com/sasateguh/aws-latency-my"
+url: "https://builder.aws.com/content/3MpX2LO5TWaeqpRf67QlDGI8OQC/aws-malaysia-or-singapore-one-week-of-latency-from-malaysian-networks"
 keywords:
   - aws
   - latency
