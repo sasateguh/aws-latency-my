@@ -15,8 +15,9 @@ import statistics as st
 D = pathlib.Path(__file__).with_name("data")
 REGION = {"ap-southeast-5": "Malaysia", "ap-southeast-1": "Singapore"}
 # Probe groups left out of the comparisons, with the reason. Globalping places probes by IP geolocation; this one reports
-# Kuching but reached the Malaysia region in 2.8 ms at best, while light in fibre needs more than 7 ms for a round trip from
-# Kuching to the peninsula. Its results stay in the data file.
+# Kuching but reached the Malaysia region in 2.8 ms at best, while light in fibre needs about 9.6 ms for a round trip from
+# Kuching to the Klang Valley (about 980 km), where data-centre probes in Cyberjaya reach the region in 1 to 2 ms. Its results
+# stay in the data file.
 EXCLUDE = {("TM TECHNOLOGY SERVICES", 4788, "Kuching"): "geolocated to Kuching, but faster than physically possible from there"}
 MIN_RESULTS = 8          # per region, for a group or network to be compared
 MIN_PAIRS = 4            # same-probe pairs, for a network or group to get its own paired median

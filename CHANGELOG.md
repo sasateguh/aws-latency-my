@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.2 (2026-12-01)
+
+Documentation corrections after an independent check of 1.0.1. Data, code results and `data/summary.json` are unchanged.
+
+- Paired check: the file has 28 or 29 probes a round, including the mislocated probe; the 137 pairs and "at least 32 different
+  probes" are counted after leaving it out. The published file was collected with the 1.0.0 script, which matched the two
+  sides by probe identity; the order-based matching applies from 1.0.1 on.
+- Consumer networks: 5.8 ms is the median gap across all 11 groups (the 10 faster groups alone give 6.2 ms).
+- IP ServerOne in Kuching: the one round of 32 that was not faster to Malaysia is the week's last round, and both its
+  Malaysia and Singapore times fell; the text now calls it a likely routing change instead of a measured one.
+- "In 19 rounds" different probe mixes is now "in at least 19 rounds", since rounds are compared by network and city.
+- The exclusion note uses the distance from Kuching to the Klang Valley (about 9.6 ms in fibre), not "the peninsula".
+
 ## 1.0.1 (2026-12-01)
 
 Corrections after a second independent review. The measurement files are unchanged; `data/summary.json` gains fields.

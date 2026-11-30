@@ -8,7 +8,7 @@ Measurements from [Globalping](https://globalping.io) probes in Malaysia to the 
 | File | Rows | Content |
 |---|---|---|
 | `latensi.jsonl` | 3,840 | The week of 22 to 30 November 2026 (UTC): 32 rounds, four targets per round, one line per probe result. |
-| `paired.jsonl` | one per probe and round | Five rounds on 30 November 2026 (14:10 to 14:59 UTC), 27 or 28 probes a round: the Singapore endpoint measured from the same probes as the Malaysia endpoint. |
+| `paired.jsonl` | one per probe and round | Five rounds on 30 November 2026 (14:10 to 14:59 UTC), 28 or 29 probes a round (including the mislocated TM probe that `analyse.py` leaves out): the Singapore endpoint measured from the same probes as the Malaysia endpoint. |
 | `summary.json` | | Output of `analyse.py`; the tests check that it reproduces exactly from the two files above. |
 
 ## Fields
@@ -35,8 +35,10 @@ resolved IP `address`.
 Globalping `ping` with `protocol: TCP`, `port: 443`, `packets: 4`, and up to 30 probes with `country: MY`. In `latensi.jsonl`
 each target was a separate measurement with its own draw of probes; one round was started by hand on 22 November at 21:15 UTC,
 then four a day at 00:17, 06:17, 12:17 and 18:17 UTC. In `paired.jsonl` the Singapore measurement reuses the probes of the
-Malaysia one (`locations` set to the first measurement's id). Globalping returns reused probes in the same order, and
-`paired.py` matches the two sides by that order, so two probes that share network, city and coordinates stay two rows.
+Malaysia one (`locations` set to the first measurement's id). The published file was collected on 30 November with the
+1.0.0 script, which matched the two sides by probe identity including user tags (removed from the file afterwards), so the
+probes that share a location stayed separate rows. Since 1.0.1, `paired.py` matches the two sides by order, which Globalping
+keeps for reused probes.
 
 ## Known issues
 
@@ -51,8 +53,8 @@ Malaysia one (`locations` set to the first measurement's id). Globalping returns
   322 ms while its fastest connection stayed at 20 to 23 ms. This moves DiGi's paired median (-245.9 ms from the averages,
   7.0 ms from the fastest connections) and accounts for 3 of the 22 pairs that were more than 2 ms slower to Malaysia. The
   rows are kept as measured; `latensi.jsonl` has 4 more retried connections, all to Malaysia (`analyse.py` counts them).
-- IP ServerOne's probes in Kuching changed route on the last day: faster to Malaysia in 31 of the 32 rounds, while in the
-  paired check both regions answered in about 17.5 ms.
+- IP ServerOne's probes in Kuching were faster to Malaysia in 31 of the 32 rounds; in the last round (30 November, 12:17 UTC)
+  and in the paired check, both regions answered in about 17.5 ms, which suggests a routing change.
 - Consumer networks are those whose probes Globalping tags `eyeball-network` in `paired.jsonl`: TM (AS4788), Maxis (AS9534,
   reported as Binariang), TIME (AS9930, reported as TTNet), U Mobile (AS38466) and DiGi (AS4818). A test checks this list.
 - The chart uses short names. AS23678 is registered as MYKRIS-AS-MY (Enterprise Managed Services Sdn. Bhd.), which

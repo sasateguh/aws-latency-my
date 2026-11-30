@@ -22,8 +22,8 @@ The write-up is on [AWS Builder Center](https://builder.aws.com/content/3MpX2LO5
 - **From 11 of the 14 networks compared, the Malaysia region answered about 6 ms faster** (5.6 to 7.5 ms, EC2 endpoint): one
   network was within 2 ms and two were faster to Singapore. The S3 endpoint gave 10 networks faster to Malaysia (by 3.6 to
   7.7 ms), 2 within 2 ms and 2 faster to Singapore.
-- **Paired check:** on 30 November (14:10 to 14:59 UTC), five rounds each measured Singapore from the same probes as Malaysia:
-  27 or 28 probes a round, at least 32 different probes, 137 pairs. The Malaysia region was more than 2 ms faster in 97
+- **Paired check:** on 30 November (14:10 to 14:59 UTC), five rounds each measured Singapore from the same probes as Malaysia,
+  28 or 29 probes a round. Leaving out the mislocated probe, that gave 137 pairs from at least 32 different probes. The Malaysia region was more than 2 ms faster in 97
   pairs, within 2 ms in 18 and more than 2 ms slower in 22, with a median difference of 5.7 ms (5.9 ms on consumer probes,
   5.6 ms on data-centre probes). For 20 of the 22 network and city groups the paired median was within 2.2 ms of the week's;
   the two exceptions, IP ServerOne in Kuching and DiGi, are explained below. Per network (Singapore minus Malaysia, so a
@@ -33,13 +33,14 @@ The write-up is on [AWS Builder Center](https://builder.aws.com/content/3MpX2LO5
 - **It held over time:** Malaysia was faster on every one of the nine days and at every time of day (02:17, 08:17, 14:17 and
   20:17 Malaysia time), with no evening slowdown for either region.
 - **Consumer networks** (those whose probes Globalping tags `eyeball-network`: TM, Maxis, TIME, U Mobile and DiGi): 10 of 11
-  groups were faster to Malaysia, by a median of 5.8 ms; TIME was the same.
+  groups were faster to Malaysia and TIME was the same; the median gap across the 11 groups was 5.8 ms.
 - **Exceptions:** from Terabix in Johor Bahru, Singapore answered in 3.6 ms against 8.2 ms. AS219206 in Cyberjaya, a small
   network with one upstream provider, was faster to Singapore: an mtr from its probe (30 November, 16:10 UTC) passes NTT's
   Singapore router `ae-91.a02.sngpsi07.sg.bb.gin.ntt.net` on the way to both regions.
-- **A route changed on the last day:** IP ServerOne's probes in Kuching were faster to Malaysia in 31 of the 32 rounds, by
-  5.7 ms over the week. In the paired check a few hours after the last round, both regions answered in about 17.5 ms from
-  there, so their route to Singapore had become shorter. TM in Kota Kinabalu was still 6.0 ms closer to Malaysia.
+- **Kuching changed on the last day:** IP ServerOne's probes in Kuching were faster to Malaysia in 31 of the 32 rounds, by
+  5.7 ms over the week; the exception was the last round (30 November, 12:17 UTC). In that round and in the paired check two
+  hours later, both regions answered in about 17.5 ms from there, which suggests a routing change. TM in Kota Kinabalu was
+  still 6.0 ms closer to Malaysia.
 - **DiGi in the paired check:** three of its four Malaysia results included one connection of about a second (a retried
   connection), which moves the average; on the fastest of the four connections it was 7.0 ms closer to Malaysia.
 - **Failed or retried connections** were rare: 0.75% of results to Malaysia and 0.38% to Singapore had a connection that got
@@ -92,7 +93,7 @@ networks with probes in Malaysia: most are Malaysian providers, but AS47583 is H
 registered with RIPE NCC.
 
 The main run had 32 rounds between 22 and 30 November (UTC). Each target was a separate measurement with its own draw of
-probes, so in 19 rounds the Malaysia and Singapore results came from different probe mixes; that is why results are compared
+probes, so in at least 19 rounds the Malaysia and Singapore results came from different probe mixes; that is why results are compared
 per network and city, using only groups with at least eight results for each region. One TM probe geolocated to Kuching
 reached the Malaysia region in 2.8 ms at best, faster than light in fibre allows from Kuching, so it is left out of every
 comparison. The paired check on 30 November measured Singapore from the same probes as Malaysia, which removes the
@@ -114,8 +115,8 @@ Python 3.11, 3.12 and 3.13.
   the same region can differ by a millisecond or so.
 - `latensi.jsonl` does not store probe ids or resolved addresses; one probe's S3 times switched between about 1 to 2 ms and
   7 to 9 ms, probably different S3 front ends.
-- Routes can change during a run, as IP ServerOne's did in Kuching. The December run adds one mtr per probe a day to show
-  such changes.
+- Routes can change during a run, as IP ServerOne's times from Kuching suggest. The December run adds one mtr per probe a
+  day to show such changes.
 - One week, one country, TCP connect time only, and no usable data from the north or the east coast of the peninsula.
 
 ## Cite
@@ -126,7 +127,8 @@ Citation metadata lives in [`CITATION.cff`](CITATION.cff) (GitHub shows it as "C
 
 The collector, the analysis, the charts and this text were written with AI assistance (Claude Code) under the author's
 direction. The measurements are real Globalping results. Every figure under Results comes from `data/summary.json`, which
-`analyse.py` rebuilds from the data, except the AS219206 route, which comes from one Globalping mtr; the probe counts under
+`analyse.py` rebuilds from the data, except the AS219206 route (one Globalping mtr) and the timing of the Kuching change (the
+raw rows); the probe counts under
 Method come from Globalping's probe list. Two independent AI reviews re-derived the figures from the raw data, checked the
 endpoint addresses and traced the outliers; version 1.0.1 corrects what the second review found (see the changelog).
 
@@ -140,9 +142,10 @@ semakan berpasangan (kedua-dua region diukur dari probe yang sama) dan skrip yan
 7.5 ms). Keputusan ini kekal setiap hari dan pada setiap waktu, termasuk waktu malam. Semakan berpasangan pada 30 November
 (probe yang sama untuk kedua-dua region, 137 pasangan) memberi median 5.7 ms. Pengecualian: dari Terabix di Johor Bahru,
 Singapura lebih cepat (3.6 lawan 8.2 ms), dan AS219206 di Cyberjaya lebih cepat ke Singapura kerana trafiknya melalui
-penghala NTT di Singapura. Laluan IP ServerOne dari Kuching berubah pada hari terakhir: dalam semakan berpasangan kedua-dua
-region menjawab dalam kira-kira 17.5 ms dari situ. Bagi rangkaian pengguna (tag `eyeball-network` Globalping: TM, Maxis,
-TIME, U Mobile, DiGi), 10 daripada 11 kumpulan lebih cepat ke Malaysia dengan median 5.8 ms.
+penghala NTT di Singapura. Dari Kuching, IP ServerOne lebih cepat ke Malaysia dalam 31 daripada 32 pusingan; pada pusingan
+terakhir dan dalam semakan berpasangan, kedua-dua region menjawab dalam kira-kira 17.5 ms, petanda laluannya berubah. Bagi
+rangkaian pengguna (tag `eyeball-network` Globalping: TM, Maxis, TIME, U Mobile, DiGi), 10 daripada 11 kumpulan lebih cepat
+ke Malaysia, dan median beza kesemua 11 kumpulan ialah 5.8 ms.
 
 **Maksudnya.** Sambungan HTTPS baharu perlukan kira-kira tiga perjalanan pergi balik, jadi beban kerja di Malaysia yang membuka
 banyak sambungan ke AWS menjimatkan kira-kira 15 hingga 20 ms bagi setiap sambungan baharu. Pilihan region juga bergantung pada
