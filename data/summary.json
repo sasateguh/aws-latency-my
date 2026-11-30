@@ -1,0 +1,738 @@
+{
+ "rows": 3840,
+ "valid": 3839,
+ "used": 3711,
+ "excluded": 128,
+ "excluded_groups": {
+  "TM TECHNOLOGY SERVICES / 4788 / Kuching": "geolocated to Kuching, but faster than physically possible from there"
+ },
+ "measurement_errors": 0,
+ "failed_probes": 1,
+ "rounds": 32,
+ "first": "2026-11-22T21:15:58+00:00",
+ "last": "2026-11-30T12:17:02+00:00",
+ "networks": 14,
+ "pooled_median_ms": {
+  "EC2 Malaysia": {
+   "n": 927,
+   "median": 6.7
+  },
+  "EC2 Singapore": {
+   "n": 928,
+   "median": 11.8
+  },
+  "S3 Malaysia": {
+   "n": 928,
+   "median": 6.9
+  },
+  "S3 Singapore": {
+   "n": 928,
+   "median": 11.0
+  }
+ },
+ "EC2": {
+  "groups": [
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 65.4,
+    "sg_median": 72.9,
+    "sg_minus_my": 7.5,
+    "my_p90": 138.4,
+    "sg_p90": 165.4,
+    "network": "U Mobile",
+    "asn": 38466,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 11,
+    "n_sg": 11,
+    "my_median": 27.1,
+    "sg_median": 34.6,
+    "sg_minus_my": 7.5,
+    "my_p90": 282.6,
+    "sg_p90": 39.2,
+    "network": "DiGi Telecommunications",
+    "asn": 4818,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 54,
+    "n_sg": 59,
+    "my_median": 5.5,
+    "sg_median": 12.5,
+    "sg_minus_my": 7.0,
+    "my_p90": 16.7,
+    "sg_p90": 20.8,
+    "network": "Binariang",
+    "asn": 9534,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 1.7,
+    "sg_median": 8.7,
+    "sg_minus_my": 7.0,
+    "my_p90": 1.8,
+    "sg_p90": 11.0,
+    "network": "IP ServerOne Solutions",
+    "asn": 45352,
+    "city": "Petaling Jaya"
+   },
+   {
+    "n_my": 24,
+    "n_sg": 24,
+    "my_median": 12.4,
+    "sg_median": 19.0,
+    "sg_minus_my": 6.6,
+    "my_p90": 14.4,
+    "sg_p90": 20.1,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Johor Bahru"
+   },
+   {
+    "n_my": 51,
+    "n_sg": 53,
+    "my_median": 6.6,
+    "sg_median": 13.2,
+    "sg_minus_my": 6.6,
+    "my_p90": 7.7,
+    "sg_p90": 14.2,
+    "network": "Enterprise Managed Services",
+    "asn": 23678,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 8,
+    "n_sg": 8,
+    "my_median": 4.5,
+    "sg_median": 11.1,
+    "sg_minus_my": 6.6,
+    "my_p90": 5.4,
+    "sg_p90": 13.5,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Ijok"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 2.0,
+    "sg_median": 8.4,
+    "sg_minus_my": 6.4,
+    "my_p90": 2.2,
+    "sg_p90": 9.3,
+    "network": "GB Network Solutions",
+    "asn": 132372,
+    "city": "Cyberjaya"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 3.0,
+    "sg_median": 9.2,
+    "sg_minus_my": 6.2,
+    "my_p90": 4.6,
+    "sg_p90": 19.9,
+    "network": "BrainStorm Network",
+    "asn": 136258,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 54,
+    "n_sg": 48,
+    "my_median": 1.6,
+    "sg_median": 7.7,
+    "sg_minus_my": 6.1,
+    "my_p90": 2.1,
+    "sg_p90": 8.7,
+    "network": "IP ServerOne Solutions",
+    "asn": 45352,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 1.2,
+    "sg_median": 7.3,
+    "sg_minus_my": 6.1,
+    "my_p90": 1.7,
+    "sg_p90": 7.8,
+    "network": "Antbox Networks",
+    "asn": 138995,
+    "city": "Cyberjaya"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 2.0,
+    "sg_median": 8.1,
+    "sg_minus_my": 6.1,
+    "my_p90": 2.6,
+    "sg_p90": 10.4,
+    "network": "IP ServerOne Solutions",
+    "asn": 45352,
+    "city": "Cyberjaya"
+   },
+   {
+    "n_my": 27,
+    "n_sg": 27,
+    "my_median": 1.8,
+    "sg_median": 7.9,
+    "sg_minus_my": 6.1,
+    "my_p90": 2.0,
+    "sg_p90": 8.2,
+    "network": "Hostinger Operations",
+    "asn": 47583,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 64,
+    "n_sg": 64,
+    "my_median": 24.2,
+    "sg_median": 30.0,
+    "sg_minus_my": 5.8,
+    "my_p90": 24.7,
+    "sg_p90": 30.8,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Kota Kinabalu"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 5.5,
+    "sg_median": 11.3,
+    "sg_minus_my": 5.8,
+    "my_p90": 6.1,
+    "sg_p90": 11.9,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Sepang"
+   },
+   {
+    "n_my": 62,
+    "n_sg": 62,
+    "my_median": 19.6,
+    "sg_median": 25.3,
+    "sg_minus_my": 5.7,
+    "my_p90": 20.0,
+    "sg_p90": 26.0,
+    "network": "IP ServerOne Solutions",
+    "asn": 45352,
+    "city": "Kuching"
+   },
+   {
+    "n_my": 64,
+    "n_sg": 64,
+    "my_median": 2.2,
+    "sg_median": 7.8,
+    "sg_minus_my": 5.6,
+    "my_p90": 2.5,
+    "sg_p90": 8.5,
+    "network": "NEBULA SYSTEMS",
+    "asn": 147040,
+    "city": "Cyberjaya"
+   },
+   {
+    "n_my": 66,
+    "n_sg": 65,
+    "my_median": 5.6,
+    "sg_median": 11.1,
+    "sg_minus_my": 5.5,
+    "my_p90": 7.5,
+    "sg_p90": 13.3,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 14,
+    "n_sg": 14,
+    "my_median": 24.1,
+    "sg_median": 29.5,
+    "sg_minus_my": 5.4,
+    "my_p90": 24.4,
+    "sg_p90": 30.2,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Labuan"
+   },
+   {
+    "n_my": 31,
+    "n_sg": 31,
+    "my_median": 17.2,
+    "sg_median": 20.9,
+    "sg_minus_my": 3.7,
+    "my_p90": 30.0,
+    "sg_p90": 33.3,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Malacca"
+   },
+   {
+    "n_my": 31,
+    "n_sg": 31,
+    "my_median": 15.1,
+    "sg_median": 15.4,
+    "sg_minus_my": 0.3,
+    "my_p90": 15.6,
+    "sg_p90": 16.2,
+    "network": "TTNet",
+    "asn": 9930,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 63,
+    "n_sg": 63,
+    "my_median": 8.2,
+    "sg_median": 3.6,
+    "sg_minus_my": -4.6,
+    "my_p90": 8.7,
+    "sg_p90": 4.1,
+    "network": "Terabix",
+    "asn": 137552,
+    "city": "Johor Bahru"
+   },
+   {
+    "n_my": 65,
+    "n_sg": 66,
+    "my_median": 21.4,
+    "sg_median": 16.4,
+    "sg_minus_my": -5.0,
+    "my_p90": 33.7,
+    "sg_p90": 18.7,
+    "network": "AS219206 (SVR4U-AS)",
+    "asn": 219206,
+    "city": "Cyberjaya"
+   }
+  ],
+  "group_count": {
+   "malaysia_faster": 20,
+   "within_2ms": 1,
+   "singapore_faster": 2,
+   "total": 23
+  },
+  "network_count": {
+   "malaysia_faster": 11,
+   "within_2ms": 1,
+   "singapore_faster": 2,
+   "total": 14
+  },
+  "median_of_group_medians": {
+   "Malaysia": 5.6,
+   "Singapore": 11.3
+  },
+  "median_group_difference_sg_minus_my": 6.1,
+  "cities_compared": [
+   "Cyberjaya",
+   "Ijok",
+   "Johor Bahru",
+   "Kota Kinabalu",
+   "Kuala Lumpur",
+   "Kuching",
+   "Labuan",
+   "Malacca",
+   "Petaling Jaya",
+   "Sepang"
+  ]
+ },
+ "S3": {
+  "groups": [
+   {
+    "n_my": 11,
+    "n_sg": 11,
+    "my_median": 25.1,
+    "sg_median": 33.5,
+    "sg_minus_my": 8.4,
+    "my_p90": 29.1,
+    "sg_p90": 45.4,
+    "network": "DiGi Telecommunications",
+    "asn": 4818,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 52,
+    "n_sg": 55,
+    "my_median": 4.4,
+    "sg_median": 11.8,
+    "sg_minus_my": 7.4,
+    "my_p90": 14.5,
+    "sg_p90": 20.4,
+    "network": "Binariang",
+    "asn": 9534,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 1.4,
+    "sg_median": 7.6,
+    "sg_minus_my": 6.2,
+    "my_p90": 1.9,
+    "sg_p90": 10.0,
+    "network": "IP ServerOne Solutions",
+    "asn": 45352,
+    "city": "Petaling Jaya"
+   },
+   {
+    "n_my": 52,
+    "n_sg": 53,
+    "my_median": 6.1,
+    "sg_median": 12.3,
+    "sg_minus_my": 6.2,
+    "my_p90": 7.2,
+    "sg_p90": 13.0,
+    "network": "Enterprise Managed Services",
+    "asn": 23678,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 56,
+    "n_sg": 53,
+    "my_median": 1.1,
+    "sg_median": 6.8,
+    "sg_minus_my": 5.7,
+    "my_p90": 1.2,
+    "sg_p90": 7.7,
+    "network": "IP ServerOne Solutions",
+    "asn": 45352,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 4.9,
+    "sg_median": 10.5,
+    "sg_minus_my": 5.6,
+    "my_p90": 5.4,
+    "sg_p90": 11.3,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Sepang"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 1.6,
+    "sg_median": 7.1,
+    "sg_minus_my": 5.5,
+    "my_p90": 2.1,
+    "sg_p90": 9.5,
+    "network": "IP ServerOne Solutions",
+    "asn": 45352,
+    "city": "Cyberjaya"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 0.8,
+    "sg_median": 6.3,
+    "sg_minus_my": 5.5,
+    "my_p90": 1.0,
+    "sg_p90": 6.5,
+    "network": "Antbox Networks",
+    "asn": 138995,
+    "city": "Cyberjaya"
+   },
+   {
+    "n_my": 66,
+    "n_sg": 66,
+    "my_median": 4.9,
+    "sg_median": 10.3,
+    "sg_minus_my": 5.4,
+    "my_p90": 7.2,
+    "sg_p90": 13.1,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 2.6,
+    "sg_median": 7.9,
+    "sg_minus_my": 5.3,
+    "my_p90": 3.9,
+    "sg_p90": 9.2,
+    "network": "BrainStorm Network",
+    "asn": 136258,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 27,
+    "n_sg": 27,
+    "my_median": 1.5,
+    "sg_median": 6.8,
+    "sg_minus_my": 5.3,
+    "my_p90": 1.6,
+    "sg_p90": 7.3,
+    "network": "Hostinger Operations",
+    "asn": 47583,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 62,
+    "n_sg": 62,
+    "my_median": 19.2,
+    "sg_median": 24.4,
+    "sg_minus_my": 5.2,
+    "my_p90": 19.4,
+    "sg_p90": 24.8,
+    "network": "IP ServerOne Solutions",
+    "asn": 45352,
+    "city": "Kuching"
+   },
+   {
+    "n_my": 14,
+    "n_sg": 14,
+    "my_median": 23.3,
+    "sg_median": 28.5,
+    "sg_minus_my": 5.2,
+    "my_p90": 23.7,
+    "sg_p90": 29.4,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Labuan"
+   },
+   {
+    "n_my": 8,
+    "n_sg": 8,
+    "my_median": 4.2,
+    "sg_median": 9.4,
+    "sg_minus_my": 5.2,
+    "my_p90": 5.3,
+    "sg_p90": 12.4,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Ijok"
+   },
+   {
+    "n_my": 64,
+    "n_sg": 64,
+    "my_median": 1.7,
+    "sg_median": 6.8,
+    "sg_minus_my": 5.1,
+    "my_p90": 2.0,
+    "sg_p90": 7.4,
+    "network": "NEBULA SYSTEMS",
+    "asn": 147040,
+    "city": "Cyberjaya"
+   },
+   {
+    "n_my": 64,
+    "n_sg": 63,
+    "my_median": 23.8,
+    "sg_median": 28.8,
+    "sg_minus_my": 5.0,
+    "my_p90": 24.2,
+    "sg_p90": 29.5,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Kota Kinabalu"
+   },
+   {
+    "n_my": 31,
+    "n_sg": 31,
+    "my_median": 14.6,
+    "sg_median": 19.6,
+    "sg_minus_my": 5.0,
+    "my_p90": 25.5,
+    "sg_p90": 26.5,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Malacca"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 65.2,
+    "sg_median": 70.2,
+    "sg_minus_my": 5.0,
+    "my_p90": 73.0,
+    "sg_p90": 76.3,
+    "network": "U Mobile",
+    "asn": 38466,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 24,
+    "n_sg": 24,
+    "my_median": 12.3,
+    "sg_median": 16.4,
+    "sg_minus_my": 4.1,
+    "my_p90": 13.3,
+    "sg_p90": 18.7,
+    "network": "TM TECHNOLOGY SERVICES",
+    "asn": 4788,
+    "city": "Johor Bahru"
+   },
+   {
+    "n_my": 31,
+    "n_sg": 31,
+    "my_median": 14.4,
+    "sg_median": 14.6,
+    "sg_minus_my": 0.2,
+    "my_p90": 15.2,
+    "sg_p90": 15.0,
+    "network": "TTNet",
+    "asn": 9930,
+    "city": "Kuala Lumpur"
+   },
+   {
+    "n_my": 32,
+    "n_sg": 32,
+    "my_median": 7.4,
+    "sg_median": 7.3,
+    "sg_minus_my": -0.1,
+    "my_p90": 8.3,
+    "sg_p90": 8.4,
+    "network": "GB Network Solutions",
+    "asn": 132372,
+    "city": "Cyberjaya"
+   },
+   {
+    "n_my": 65,
+    "n_sg": 65,
+    "my_median": 20.2,
+    "sg_median": 15.4,
+    "sg_minus_my": -4.8,
+    "my_p90": 22.4,
+    "sg_p90": 22.4,
+    "network": "AS219206 (SVR4U-AS)",
+    "asn": 219206,
+    "city": "Cyberjaya"
+   },
+   {
+    "n_my": 63,
+    "n_sg": 63,
+    "my_median": 7.5,
+    "sg_median": 2.7,
+    "sg_minus_my": -4.8,
+    "my_p90": 8.3,
+    "sg_p90": 3.1,
+    "network": "Terabix",
+    "asn": 137552,
+    "city": "Johor Bahru"
+   }
+  ],
+  "group_count": {
+   "malaysia_faster": 19,
+   "within_2ms": 2,
+   "singapore_faster": 2,
+   "total": 23
+  },
+  "network_count": {
+   "malaysia_faster": 10,
+   "within_2ms": 2,
+   "singapore_faster": 2,
+   "total": 14
+  },
+  "median_of_group_medians": {
+   "Malaysia": 6.1,
+   "Singapore": 10.5
+  },
+  "median_group_difference_sg_minus_my": 5.2,
+  "cities_compared": [
+   "Cyberjaya",
+   "Ijok",
+   "Johor Bahru",
+   "Kota Kinabalu",
+   "Kuala Lumpur",
+   "Kuching",
+   "Labuan",
+   "Malacca",
+   "Petaling Jaya",
+   "Sepang"
+  ]
+ },
+ "daily_ec2_median_ms": {
+  "2026-11-22": {
+   "Malaysia": 7.4,
+   "Singapore": 10.9
+  },
+  "2026-11-23": {
+   "Malaysia": 6.5,
+   "Singapore": 11.2
+  },
+  "2026-11-24": {
+   "Malaysia": 6.6,
+   "Singapore": 11.2
+  },
+  "2026-11-25": {
+   "Malaysia": 6.6,
+   "Singapore": 11.3
+  },
+  "2026-11-26": {
+   "Malaysia": 7.6,
+   "Singapore": 12.7
+  },
+  "2026-11-27": {
+   "Malaysia": 7.7,
+   "Singapore": 11.9
+  },
+  "2026-11-28": {
+   "Malaysia": 7.7,
+   "Singapore": 12.2
+  },
+  "2026-11-29": {
+   "Malaysia": 6.6,
+   "Singapore": 11.4
+  },
+  "2026-11-30": {
+   "Malaysia": 6.4,
+   "Singapore": 13.5
+  }
+ },
+ "rounds_with_different_probe_mix_ec2": 19,
+ "time_of_day_ec2_median_ms_myt": {
+  "02:17": {
+   "Malaysia": 7.3,
+   "Singapore": 11.4
+  },
+  "08:17": {
+   "Malaysia": 6.6,
+   "Singapore": 11.9
+  },
+  "14:17": {
+   "Malaysia": 7.5,
+   "Singapore": 12.3
+  },
+  "20:17": {
+   "Malaysia": 6.6,
+   "Singapore": 11.5
+  }
+ },
+ "consumer_networks_ec2": {
+  "groups": 10,
+  "networks": [
+   "Maxis",
+   "TIME",
+   "TM",
+   "U Mobile"
+  ],
+  "median_of_group_medians": {
+   "Malaysia": 13.8,
+   "Singapore": 17.2
+  },
+  "median_group_difference_sg_minus_my": 5.8,
+  "count": {
+   "malaysia_faster": 9,
+   "within_2ms": 1
+  }
+ },
+ "results_with_packet_loss": {
+  "Malaysia": {
+   "results": 1855,
+   "with_loss": 10,
+   "share": 0.0054
+  },
+  "Singapore": {
+   "results": 1856,
+   "with_loss": 7,
+   "share": 0.0038
+  }
+ }
+}
