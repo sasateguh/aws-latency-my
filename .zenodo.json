@@ -1,0 +1,26 @@
+{
+ "upload_type": "dataset",
+ "title": "aws-latency-my: latency from Malaysian networks to the AWS Malaysia and Singapore regions",
+ "description": "One week of TCP connect measurements (22 to 30 November 2026) from Globalping probes in Malaysia to the EC2 and S3 API endpoints of the AWS Asia Pacific (Malaysia) region, ap-southeast-5, and the Asia Pacific (Singapore) region, ap-southeast-1: 32 rounds and 3,840 probe results, plus a paired check in which both regions were measured from the same probes. Includes the collector, the analysis (standard library only), charts and tests. From 11 of the 14 networks compared, the Malaysia region answered 5 to 7 ms faster; two networks were faster to Singapore. Data: CC BY 4.0. Code: MIT. The scripts and text were written with AI assistance (Claude Code); the measurements are real Globalping results and every figure is produced by analyse.py.",
+ "creators": [
+  {
+   "name": "Malib, Aiman",
+   "orcid": "0009-0000-1719-9800",
+   "affiliation": "Sasa Teguh"
+  }
+ ],
+ "version": "1.0.0",
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "keywords": [
+  "aws",
+  "latency",
+  "malaysia",
+  "network-measurement",
+  "globalping",
+  "cloud-regions",
+  "open-data",
+  "ap-southeast-5",
+  "ap-southeast-1"
+ ]
+}
